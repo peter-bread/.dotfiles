@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+#
+# Generate a random color in hex.
+#
+# This does not print the '#'.
+
+import random
+
+color = random.randbytes(3).hex()
+print(color)
+
+# vi: sw=4
