@@ -32,6 +32,8 @@ esac
 # User-specific scripts and executables.
 mkdir -p "$HOME"/.local/bin && path-prepend "$HOME"/.local/bin
 
+[ -d $HOME/opt/nvim/bin ] && path-prepend "$HOME/opt/nvim/bin"
+
 safe-source -s "$HOME"/.sdkman/bin/sdkman-init.sh
 
 safe-source -f "$HOME"/.ghcup/env
