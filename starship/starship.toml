@@ -25,10 +25,11 @@ success_symbol = "n/a"                    # This is only set to get status to ap
 format         = '[\[$status\]]($style) '
 
 [character]
-# success_symbol = '[\$](bold green)'
-# error_symbol   = '[!](bold red)'
-success_symbol = '[󰶻 ](bold green)'
-error_symbol   = '[ ](bold red)'
+success_symbol = '[\$](bold green)'
+error_symbol   = '[!](bold red)'
+# success_symbol = '[󰶻 ](bold green)'
+# error_symbol   = '[ ](bold red)'
+
 # success_symbol = '[»](bold green)'
 # success_symbol = '[󰄾 ](bold green)'
 # success_symbol = '[ ](bold green)'
